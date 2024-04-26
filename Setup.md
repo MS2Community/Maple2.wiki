@@ -1,0 +1,39 @@
+# Prerequisites
+
+If you are a beginner, you want to use **Visual Studio 2022** for the entirety of the setup. Remember, if you decide for Visual Studio 2022, you only need to do the Visual Studio 2022 parts of the tutorial and you can skip the other sections.
+
+> **WARNING**: You need to use Visual Studio 2022 Community (higher editions such as professional also work, but are not required). **Versions below 2022 will NOT work**
+
+If you know what you are doing, we also have instructions how to setup the server using Visual Studio CODE but it is NOT recommended for beginners.
+
+1. Download **Visual Studio 2022** Community Edition
+
+    - [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/) (RECOMMENDED)
+    - [Visual Studio Code](https://code.visualstudio.com/?wt.mc_id=vscom_downloads)
+
+    In case you prefer a Visual Studio alternative, you can use Rider. **Rider is paid but free for students.** The largest difference between Rider and Visual Studio will be, perhaps, different namings for the menu options, but you should be able to follow along the Visual Studio Setup analogously.
+
+    - [Rider](https://www.jetbrains.com/rider/)
+
+2. .NET 7.0 SDK for your platform. If you are using Windows 64 bit, download Windows x64. **If using Visual Studio 2022, you can skip this.**
+
+    - [.NET 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+
+3. EF Core CLI is used for setting up the database and creating migrations
+
+    - [EF Core CLI](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
+    - Since we are using .NET 7, use this command to install dotnet-ef: `dotnet tool install --global dotnet-ef --version 7.0.7`
+
+4. MySQL. When installing MySQL you can leave all the settings as default, just choose a username/password and don't forget it.
+
+    - [MySQL](https://dev.mysql.com/downloads/windows/installer/8.0.html)
+
+5. Up-to-date Maple2 repository. If you are familiar with Git then it is recommended to clone or fork the repository, otherwise, use the download link and extract the files.
+
+    - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
+    - [ZIP File](https://github.com/AngeloTadeucci/Maple2/archive/refs/heads/master.zip)
+
+6. MapleStory2 client with Orion2 already injected.
+
+    - [Mega](https://mega.nz/file/IKtRURgA#fwQvteamrhm0825SRhqdsPY_gunufECdqANk1XBwmPQ)
+    - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
