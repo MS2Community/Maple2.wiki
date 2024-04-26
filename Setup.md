@@ -37,3 +37,33 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [Mega](https://mega.nz/file/IKtRURgA#fwQvteamrhm0825SRhqdsPY_gunufECdqANk1XBwmPQ)
     - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
+
+# Installing MySQL
+
+1. Download and open the MySQL Installer.
+
+2. Select the **Server Only** option and click next, then click execute.
+
+3. You can keep clicking next until **Accounts and Roles** step of `Configuration`, make sure to add a password and remember it, you will need it later. You can ignore the add user option.
+
+4. Keep clicking next and finish the setup.
+
+![DBeaver_AddDB-e7345838eb516ee3d9dd0f86a8a59fbe](https://github.com/AngeloTadeucci/Maple2/assets/15664821/ece33865-34df-4fa4-896a-af24d6310681)
+
+# Setting up the server
+
+1. Download and extract the MapleStory2 client with Orion2 already injected
+
+2. Download or clone [Maple2](https://github.com/AngeloTadeucci/Maple2). It is highly recommended to clone or fork the repository: If you do so, you can update to the latest Server changes using GitHub Desktop and even contribute your code changes easily.
+
+3. Install .NET 7, if you are using Visual Studio 22, it'll install for you.
+
+4. Go to where MapleStory2 Client is extracted, copy the path of the **Data** folder (Example: `D:\MapleStory2\Maplestory 2 Client\Data`). 
+
+5. Go into your Maple2 server folder, make copy of the file `.env.example` and rename it to `.env` and open it with a text editor or code editor.
+    1. Update **MS2_DATA_FOLDER** to the path you copied in the last step
+    2. Update **DB_PASSWORD** with the password you used on the third step of **Installing MySQL**
+
+# Metadata ingestion
+
+WIP - 
