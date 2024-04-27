@@ -72,3 +72,13 @@ If you know what you are doing, we also have instructions how to setup the serve
 2. Run the project **Maple2.Database.Seed**, you can follow either of the following steps:
     1. You can open the solution in VS22 and select `Maple2.Database.Seed` in the top bar and run it
     2. Or you can go to the root folder of **Maple2** and run `dotnet run --project Maple2.Database.Seed`
+
+# Running the server
+
+Servers should be started in the following order:
+
+1. `Maple2.Server.World`
+1. `Maple2.Server.Game`
+1. `Maple2.Server.Login`
+
+During development, you will generally just restart the `Game` server, and occasionally the `World` server. Doing so should be a safe operation, and all users will be kicked to the login screen.
