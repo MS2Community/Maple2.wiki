@@ -35,16 +35,3 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [Mega](https://mega.nz/file/IKtRURgA#fwQvteamrhm0825SRhqdsPY_gunufECdqANk1XBwmPQ)
     - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
-
-
-
-# Running the server
-
-Servers should be started in the following order:
-
-1. `Maple2.Server.World`
-1. `Maple2.Server.Game`
-1. `Maple2.Server.Login`
-1. `Maple2.Server.Web`
-
-During development, you will generally just restart the `Game` server, and occasionally the `World` server. Doing so should be a safe operation, and all users will be kicked to the login screen.
