@@ -36,14 +36,7 @@ If you know what you are doing, we also have instructions how to setup the serve
     - [Mega](https://mega.nz/file/IKtRURgA#fwQvteamrhm0825SRhqdsPY_gunufECdqANk1XBwmPQ)
     - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
 
-# Database setup
 
-1. Run the project **Maple2.File.Ingest**, you can follow either of the following steps:
-    1. You can open the solution in VS22 and select `Maple2.File.Ingest` in the top bar and run it
-    2. Or you can go to the root folder of **Maple2** and run `dotnet run --project Maple2.File.Ingest`
-2. Run the project **Maple2.Database.Seed**, you can follow either of the following steps:
-    1. You can open the solution in VS22 and select `Maple2.Database.Seed` in the top bar and run it
-    2. Or you can go to the root folder of **Maple2** and run `dotnet run --project Maple2.Database.Seed`
 
 # Running the server
 
