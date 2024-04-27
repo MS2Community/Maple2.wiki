@@ -62,8 +62,13 @@ If you know what you are doing, we also have instructions how to setup the serve
 
 5. Go into your Maple2 server folder, make copy of the file `.env.example` and rename it to `.env` and open it with a text editor or code editor.
     1. Update **MS2_DATA_FOLDER** to the path you copied in the last step
-    2. Update **DB_PASSWORD** with the password you used on the third step of **Installing MySQL**
+    2. Update **DB_PASSWORD** with the password you used on the third step of [Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Setup#installing-mysql)
 
-# Metadata ingestion
+# Database setup
 
-WIP - 
+1. Run the project **Maple2.File.Ingest**, you can follow either of the following steps:
+    1. You can open the solution in VS22 and select `Maple2.File.Ingest` in the top bar and run it
+    2. Or you can go to the root folder of **Maple2** and run `dotnet run --project Maple2.File.Ingest`
+2. Run the project **Maple2.Database.Seed**, you can follow either of the following steps:
+    1. You can open the solution in VS22 and select `Maple2.Database.Seed` in the top bar and run it
+    2. Or you can go to the root folder of **Maple2** and run `dotnet run --project Maple2.Database.Seed`
