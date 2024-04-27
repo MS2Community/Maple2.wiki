@@ -1,6 +1,6 @@
 * [Home](https://github.com/AngeloTadeucci/Maple2/wiki)
 * Setup guide
-    * [Prerequisites](https://github.com/AngeloTadeucci/Maple2/wiki/Setup)
+    * [Prerequisites](https://github.com/AngeloTadeucci/Maple2/wiki/Prerequisites)
     * [Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL)
     * [Setting up the server](https://github.com/AngeloTadeucci/Maple2/wiki/Setting-up-the-server)
     * [Database setup](https://github.com/AngeloTadeucci/Maple2/wiki/Database-setup)
