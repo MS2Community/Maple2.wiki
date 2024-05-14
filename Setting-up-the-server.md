@@ -2,7 +2,7 @@
 
 2. Download or clone [Maple2](https://github.com/AngeloTadeucci/Maple2). It is highly recommended to clone or fork the repository: If you do so, you can update to the latest Server changes using GitHub Desktop and even contribute your code changes easily.
 
-3. Install .NET 7, if you are using Visual Studio 22, it'll install for you.
+3. Install .NET 8, if you are using Visual Studio 22, it'll install for you.
 
 4. Go to where MapleStory2 Client is extracted, copy the path of the **Data** folder (Example: `D:\MapleStory2\Maplestory 2 Client\Data`). 
 
