@@ -13,14 +13,14 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [Rider](https://www.jetbrains.com/rider/)
 
-2. .NET 7.0 SDK for your platform. If you are using Windows 64 bit, download Windows x64. **If using Visual Studio 2022, you can skip this.**
+2. .NET 8.0 SDK for your platform. If you are using Windows 64 bit, download Windows x64. **If using Visual Studio 2022, you can skip this.**
 
-    - [.NET 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+    - [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 3. EF Core CLI is used for setting up the database and creating migrations
 
     - [EF Core CLI](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
-    - Since we are using .NET 7, use this command to install dotnet-ef: `dotnet tool install --global dotnet-ef --version 7.0.7`
+    - Use this command in terminal to install dotnet-ef: `dotnet tool install --global dotnet-ef`
 
 4. MySQL. When installing MySQL you can leave all the settings as default, just choose a username/password and don't forget it.
 
