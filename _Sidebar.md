@@ -9,3 +9,4 @@
     * [Migrations](https://github.com/AngeloTadeucci/Maple2/wiki/Migrations)
 * Tutorials
     * [Understanding packets](https://github.com/AngeloTadeucci/Maple2/wiki/Understanding-packets)
+* [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/FAQ)
