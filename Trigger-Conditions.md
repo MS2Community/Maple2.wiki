@@ -57,7 +57,8 @@ No conditioning. Always proceed.
 
 <details>
   <summary><h2>WaitTick</h2></summary>
-	Will be true once [ticks] have passed.
+
+  Will be true once [ticks] have passed.
 | Args | Name | Type | Default | Description | 
 |------|------|------|---------|-------------|
 | waitTick | ticks | int |  | Amount of ticks to wait. |
@@ -240,7 +241,7 @@ True if an NPC's, spawned by EventSpawnPointNPC [spawnPointId], extraData of [ke
 | spawnPointID | spawnPointId | int |  | EvenSpawnPointNPC SpawnPointID |
 | extraDataKey | key | string |  | NPC AI extraData key |
 | extraDataValue | value | int |  | Value to be compared to. |
-| operator | operator | string | unknown | Seen in the wild only as GreaterEqual. Logic operation. Possible can be:<br>**LessEqual**, **Less**,<br>**Equal**,<br>**Greater**, **GreaterEqual** |
+| operator | operator | string | unknown | Seen in the wild only as GreaterEqual. Logic operation. Possibly can be:<br>**LessEqual**, **Less**,<br>**Equal**,<br>**Greater**, **GreaterEqual** |
 </details>
 
 ---
@@ -690,7 +691,7 @@ True if whether the player answered the widget correctly is [bool].
 <details>
   <summary><h2>타임이벤트가발동했으면 - Time Event Triggered</h2></summary>
 
-  Seen only in old clients.
+  Seen only in old clients. Could possibly work with modern server TimeEvents?
 | Args | Name | Type | Default | Description | 
 |------|------|------|---------|-------------|
 | arg1 | timeEventId | int | unknown | Time event ID.<br/>8-Puzzron's Cave<br/>9-Red Arena<br/>10-Blood Mine<br/>11-Trap Master<br/>12-Ludibrium Escape<br/>13-Crazy Runners<br/>14-Sole Survivor<br/>15-Spring Beach|
@@ -701,7 +702,7 @@ True if whether the player answered the widget correctly is [bool].
 <details>
   <summary><h2>시간표확인 - Check Timetable</h2></summary>
 
-  Seen only in old clients. Paired with trigger action 시간표를설정한다 (Create Timetable)
+  Seen only in old clients. Paired with trigger action 시간표를설정한다 (Create Timetable). Like server TimeEvents, but if they were gross and created by triggers.
 </details> 
 
 <details>
