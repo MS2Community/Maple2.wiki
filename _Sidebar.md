@@ -9,4 +9,6 @@
     * [Migrations](https://github.com/AngeloTadeucci/Maple2/wiki/Migrations)
 * Tutorials
     * [Understanding packets](https://github.com/AngeloTadeucci/Maple2/wiki/Understanding-packets)
+* Documentation
+    * [Trigger Conditions](https://github.com/AngeloTadeucci/Maple2/wiki/Trigger-Conditions)
 * [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/FAQ)
