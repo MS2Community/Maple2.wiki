@@ -24,7 +24,7 @@ You can select the loopback interface if you want to be able to log packets from
 
 ## How to read values in an array of bytes
 
-**Byte** and **boolean** is 2 digits in the byte array, following that:
+**Byte** and **boolean** is 2 digits (one byte ;) ), in a byte array, following that:
 
 **Short** is equal to 2 bytes; i.e:
 
