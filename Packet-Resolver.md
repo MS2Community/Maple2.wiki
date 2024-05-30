@@ -84,9 +84,9 @@ Now we can see that the mode 8 of the packet `0x00AA` has structure like this:
 Short   - OPCODE
 Byte    - Header/Mode
 Int     - Loop counter
-    Int     - Some value
-    Int     - Some value
-Int - Some value
+  Int   - Some value
+  Int   - Some value
+Int     - Some value
 ```
 
 Using the packet resolver on the packet from the [Understanding packet](https://github.com/AngeloTadeucci/Maple2/wiki/Understanding-packets) tutorial, we can finally find the correct structure and it looks like this:
