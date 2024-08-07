@@ -31,7 +31,7 @@ If you know what you are doing, we also have instructions how to setup the serve
     - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
     - [ZIP File](https://github.com/AngeloTadeucci/Maple2/archive/refs/heads/master.zip)
 
-6. MapleStory2 client with Orion2 already injected.
+6. MapleStory2 client with Orion2/Maple2 already injected.
 
-    - [Mega](https://mega.nz/file/IKtRURgA#fwQvteamrhm0825SRhqdsPY_gunufECdqANk1XBwmPQ)
+    - [Custom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2)
     - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
