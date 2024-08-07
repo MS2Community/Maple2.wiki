@@ -33,5 +33,5 @@ If you know what you are doing, we also have instructions how to setup the serve
 
 6. MapleStory2 client with Orion2/Maple2 already injected.
 
-    - [Custom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2)
+    - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2) - This downloads directly from Steam
     - [Self-hosted](https://tadeucci.dev/MapleStory2Client.zip) - MD5: 22b03a2952e8ff324c8eb84da7cf8f0d
