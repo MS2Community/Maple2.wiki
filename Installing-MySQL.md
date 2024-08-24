@@ -15,6 +15,8 @@ Download a compatible database GUI tool. This will help you delete your database
 
 A tested and recommended tool is [DBeaver](https://dbeaver.io/download/).
 
+**If you haven't run `Maple2.File.Ingest` you will see no databases shown in the gif below and that's fine**
+
 1. Open DBeaver, click on the 'New Database Connection' icon on the top left.
 1. Select MySQL and click next.
 1. Add the database, username and password then click finish.
