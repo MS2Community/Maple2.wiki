@@ -1,11 +1,6 @@
-## Where is the file Server.m2d?
+## Where is the file Server.m2d? How to skip Navmesh generation?
 
-Join the [community discord](https://discord.gg/MpWpH65ayZ) and go to [resources](https://discord.com/channels/1233581457470128209/1233882069768339529)
-
-## How to skip Navmesh generation?
-
-Join the [community discord](https://discord.gg/MpWpH65ayZ) and go to [resources](https://discord.com/channels/1233581457470128209/1276990685110734869)
-
+Join the [community discord](https://discord.gg/MpWpH65ayZ) and go to [resources](https://discord.com/channels/1233581457470128209/1233585307870560337)
 
 ## Code 10061 when trying to log-in
 
