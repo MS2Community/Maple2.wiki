@@ -1,4 +1,4 @@
-1. Download and extract the MapleStory2 client with Orion2 already injected
+1. Download and extract the MapleStory2 client with Maple2 already injected
 
 2. Download or clone [Maple2](https://github.com/AngeloTadeucci/Maple2). It is highly recommended to clone or fork the repository: If you do so, you can update to the latest Server changes using GitHub Desktop and even contribute your code changes easily.
 
