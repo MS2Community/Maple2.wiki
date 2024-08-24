@@ -22,3 +22,8 @@ A tested and recommended tool is [DBeaver](https://dbeaver.io/download/).
 1. Add the database, username and password then click finish.
 
 ![DBeaver_AddDB-e7345838eb516ee3d9dd0f86a8a59fbe](https://github.com/AngeloTadeucci/Maple2/assets/15664821/ece33865-34df-4fa4-896a-af24d6310681)
+
+***
+
+# [Next step - Setting up the server](https://github.com/AngeloTadeucci/Maple2/wiki/Setting-up-the-server)
+
