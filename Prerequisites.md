@@ -34,3 +34,8 @@ If you know what you are doing, we also have instructions how to setup the serve
 6. MapleStory2 client
 
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2) - This downloads directly from Steam
+
+***
+
+
+# [Next step - Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL)
