@@ -1,10 +1,19 @@
+# About Docker
+
+You can read more about docker [here](https://docs.docker.com/get-started/docker-overview/), but in short Docker provides the ability to package and run an application in a loosely isolated environment called a container.
+
+In the case of this emulator you won't need to install **MySQL** and **.NET** in your computer, but you will NEED to enable [Virtualization](https://docs.docker.com/desktop/troubleshoot/topics/#virtualization) in your **BIOS** if you don't have enabled already since Docker uses Hyper-V or WSL2, you can read for about it [here](https://docs.docker.com/desktop/install/windows-install/#system-requirements). 
+
 # Setup
 
 1. Up-to-date Maple2 repository. If you are familiar with Git then it is recommended to clone or fork the repository, otherwise, use the download link and extract the files.
    - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
    - [ZIP File](https://github.com/AngeloTadeucci/Maple2/archive/refs/heads/master.zip)
-2. MapleStory2 client
+1. MapleStory2 client
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
+1. Install `Docker Desktop` on Windows or `Docker Engine` on Linux
+    - [Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
+    - [Docker Engine on Linux](https://docs.docker.com/engine/install/)
 
 ## Configure ENV
 
@@ -32,9 +41,9 @@ Go to where you cloned or extracted the Maple2 project.
 
 ## If you have MySQL already installed on your machine
 
-You might get an error like `Error response from daemon: Ports are not available`. 
+When starting the database container you might get an error like `Error response from daemon: Ports are not available`. 
 
-To fix this go to the `compose.yml` file in the root of the `Maple2` folder, look for the `mysql` service and in the `ports` section use a new available port like `- 3307:3306`. This new port is only used for outside connection of docker, for example DBeaver.
+To fix this go to the `compose.yml` file in the root of the `Maple2` folder, look for the `mysql` service and in the `ports` section use a new available port like `- 3307:3306`. This new port is only used for outside connection of docker, for example [DBeaver](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL#database-gui).
 
 ## Setup Database and ingest Metadata
 
@@ -43,6 +52,15 @@ Open a terminal window inside the `Maple2` folder and run the following command:
 ```sh
 docker compose run --rm -it file-ingest
 ```
+
+File Ingest requires a good amount of memory, around 8GB of RAM if you are not generating **Navmeshes** (You can skip it as detailed above).
+
+If you want to check how much memory **file-ingest** is using and the max amount reserved for Docker, you can use this command:
+```sh
+docker stats
+```
+
+If you think `file-ingest` is hanging because of not enough memory, if using WSL2 go [here](https://learn.microsoft.com/en-us/windows/wsl/wsl-config#wslconfig) to get more details on how to increase the memory limit and amount of CPU threads Docker will use.
 
 ## Run servers
 
