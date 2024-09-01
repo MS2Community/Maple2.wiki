@@ -32,7 +32,7 @@ Go to where you cloned or extracted the Maple2 project.
 
 ## Setup Database and ingest Metadata
 
-Open a terminal window inside the `Maple2` folder and run the following command. [(How to open terminal window inside a folder?)](https://letmegooglethat.com/?q=How+to+open+terminal+window+inside+a+folder%3F)
+Open a terminal window inside the `Maple2` folder and run the following command.
 
 ```sh
 docker compose run --rm -it file-ingest
