@@ -43,6 +43,12 @@ docker compose run --rm -it file-ingest
 After `file-ingest` ends on the same terminal window, run the following commands:
 
 ```sh
+docker compose build
+```
+
+Wait for it to finish and run:
+
+```sh
 docker compose up login world web -d
 ```
 
