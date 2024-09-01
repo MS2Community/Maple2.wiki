@@ -57,3 +57,9 @@ We run the **Game** server after since it requires the **World** server to be ru
 ```sh
 docker compose up game-main -d
 ```
+
+Use this command to see the logs and check if everything is fine:
+
+```sh
+docker compose logs -f
+```
