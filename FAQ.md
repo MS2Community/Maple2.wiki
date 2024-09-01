@@ -1,4 +1,8 @@
-## Where is the file Server.m2d? Where are the pre-generated Navmeshes?
+## Where is the file `Server.m2d`? 
+
+[MapleStory2-XML repository](https://github.com/Zintixx/MapleStory2-XML) in the [releases](https://github.com/Zintixx/MapleStory2-XML/releases) tab.
+
+## Where are the pre-generated Navmeshes?
 
 Join the [community discord](https://discord.gg/MpWpH65ayZ) and go to [resources](https://discord.com/channels/1233581457470128209/1233585307870560337)
 
