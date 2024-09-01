@@ -76,14 +76,18 @@ Wait for it to finish and run:
 docker compose up login world web -d
 ```
 
+Use this command to see the logs and check if everything is fine:
+
+```sh
+docker compose logs -f
+```
+
 We run the **Game** server after since it requires the **World** server to be running. Doing it with a single command wont work.
 
 ```sh
 docker compose up game-main -d
 ```
 
-Use this command to see the logs and check if everything is fine:
+Check again if everything is fine and you should see "Channel 1 has become active"!
 
-```sh
-docker compose logs -f
-```
+Any issues go to the [community discord server](https://discord.gg/UzUyy4gUgh) for help or check the [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/FAQ)!
