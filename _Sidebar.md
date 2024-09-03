@@ -4,6 +4,7 @@
     2. [Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL)
     3. [Setting up the server](https://github.com/AngeloTadeucci/Maple2/wiki/Setting-up-the-server)
     4. [Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)
+    - [Docker](https://github.com/AngeloTadeucci/Maple2/wiki/Docker)
 * Development
     * [Migrations](https://github.com/AngeloTadeucci/Maple2/wiki/Migrations)
 * Tutorials
