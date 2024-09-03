@@ -35,6 +35,13 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2) - This downloads directly from Steam
 
+## Additional files
+
+1. Server.m2d & Xml.m2d
+    1. Download our custom `Server.m2d` & `Xml.m2d` XML files from [MapleStory2-XML releases](https://github.com/Zintixx/MapleStory2-XML/releases) repository.
+    1. Place the `Server.m2d` inside the folder you just copied the path, `Server.m2d` should be together with `Xml.m2d`.
+    - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
+
 ***
 
 
