@@ -12,11 +12,10 @@
     1. You can open the solution in VS22 and select `Maple2.File.Ingest` in the top bar and run it
     2. Or you can go to the **Maple2.File.Ingest** folder and run `dotnet run`
 
-**Optional**
+**Optional - Skipping long Navmesh generation. (Up to 40+ minutes running)**
 
-1. Skipping long Navmesh generation. (Up to 40+ minutes running)
-    1. Join our [community discord server](https://discord.gg/UzUyy4gUgh), go to the #resources channel and download the `Navmeshes.7z` file.
-    2. Extract the `Navmeshes` folder inside the `Maple2.File.Ingest` folder.
+1. Join our [community discord server](https://discord.gg/UzUyy4gUgh), go to the #resources channel and download the `Navmeshes.7z` file.
+2. Extract the `Navmeshes` folder inside the `Maple2.File.Ingest` folder.
 
 ***
 
