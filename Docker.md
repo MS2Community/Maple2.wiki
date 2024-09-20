@@ -33,12 +33,6 @@ Go to where you cloned or extracted the Maple2 project.
     1. Place the four files inside the MapleStory 2 client folder within the Data folder. The Data folder is where you will see an existing `Xml.m2d` and `Xml.m2h`. Place all of them in this Data folder, replacing the existing `Xml.m2d` and `Xml.m2h` files.
     - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 
-**Optional**
-
-1. Skipping long Navmesh generation. (Up to 40+ minutes running)
-    1. Join our [community discord server](https://discord.gg/UzUyy4gUgh), go to the #resources channel and download the `Navmeshes.7z` file.
-    2. Extract the `Navmeshes` folder inside the `Maple2.File.Ingest` folder.
-
 ## If you have MySQL already installed on your machine
 
 When starting the database container you might get an error like `Error response from daemon: Ports are not available`. 
@@ -53,7 +47,7 @@ Open a terminal window inside the `Maple2` folder and run the following command:
 docker compose run --rm -it file-ingest
 ```
 
-File Ingest requires a good amount of memory, around 8GB of RAM if you are not generating **Navmeshes** (You can skip it as detailed above).
+File Ingest requires a good amount of memory, around 8GB of RAM
 
 If you want to check how much memory **file-ingest** is using and the max amount reserved for Docker, you can use this command:
 ```sh
