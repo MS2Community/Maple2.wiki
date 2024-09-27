@@ -1,4 +1,4 @@
-1. Download or clone [Maple2](https://github.com/AngeloTadeucci/Maple2). It is highly recommended to clone or fork the repository: If you do so, you can update to the latest Server changes using GitHub Desktop and even contribute your code changes easily.
+1. Clone [Maple2](https://github.com/AngeloTadeucci/Maple2). If you already did this, go to next step :)
 
 2. Install .NET 8, if you are using Visual Studio 22, it'll install for you.
 
