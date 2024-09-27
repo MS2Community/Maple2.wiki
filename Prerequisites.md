@@ -26,10 +26,9 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [MySQL](https://dev.mysql.com/downloads/windows/installer/8.0.html)
 
-5. Up-to-date Maple2 repository. If you are familiar with Git then it is recommended to clone or fork the repository, otherwise, use the download link and extract the files.
+5. Up-to-date Maple2 repository. If you are familiar with Git then it is recommended to clone or fork the repository, **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY**
 
     - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
-    - [ZIP File](https://github.com/AngeloTadeucci/Maple2/archive/refs/heads/master.zip)
 
 6. MapleStory2 client
 
