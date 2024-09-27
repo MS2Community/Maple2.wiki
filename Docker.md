@@ -10,6 +10,10 @@ In the case of this emulator you won't need to install **MySQL** and **.NET** in
     - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
 1. MapleStory2 client
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
+1. Server.m2d & Xml.m2d
+    1. Download our custom `Server.m2d`, `Server.m2h`, `Xml.m2d`, & `Xml.m2h` XML files from [MapleStory2-XML releases](https://github.com/Zintixx/MapleStory2-XML/releases) repository.
+    1. Place the four files inside the MapleStory 2 client folder within the Data folder. The Data folder is where you will see an existing `Xml.m2d` and `Xml.m2h`. Place all of them in this Data folder, replacing the existing `Xml.m2d` and `Xml.m2h` files.
+    - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 1. Install `Docker Desktop` on Windows or `Docker Engine` on Linux
     - [Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
     - [Docker Engine on Linux](https://docs.docker.com/engine/install/)
@@ -25,12 +29,6 @@ Go to where you cloned or extracted the Maple2 project.
     1. Set the value of `MS2_DOCKER_DATA_FOLDER` as the path you just copied. Like `MS2_DOCKER_DATA_FOLDER=D:\MapleStory2\MapleStory 2 Client\Data`
 1. Define a password you want for the MySQL server and change it after `DB_PASSWORD=`. Like `DB_PASSWORD=mysupersecretandsecurepassword`
 
-## Additional files
-
-1. Server.m2d & Xml.m2d
-    1. Download our custom `Server.m2d`, `Server.m2h`, `Xml.m2d`, & `Xml.m2h` XML files from [MapleStory2-XML releases](https://github.com/Zintixx/MapleStory2-XML/releases) repository.
-    1. Place the four files inside the MapleStory 2 client folder within the Data folder. The Data folder is where you will see an existing `Xml.m2d` and `Xml.m2h`. Place all of them in this Data folder, replacing the existing `Xml.m2d` and `Xml.m2h` files.
-    - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 
 ## If you have MySQL already installed on your machine
 
