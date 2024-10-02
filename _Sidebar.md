@@ -12,4 +12,4 @@
     * [Packet Resolver](https://github.com/AngeloTadeucci/Maple2/wiki/Packet-Resolver)
 * Documentation
     * [Trigger Conditions](https://github.com/AngeloTadeucci/Maple2/wiki/Trigger-Conditions)
-* [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/FAQ)
+* [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/Frequently-Asked-Questions-&-Frequently-Seen-Errors)
