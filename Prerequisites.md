@@ -26,9 +26,10 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [MySQL](https://dev.mysql.com/downloads/windows/installer/8.0.html)
 
-5. Up-to-date Maple2 repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY**
+5. Up-to-date [Maple2](https://github.com/AngeloTadeucci/Maple2) repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY AS ZIP**
 
-    - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
+    - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository 
+    - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
 
 6. MapleStory2 client
 
