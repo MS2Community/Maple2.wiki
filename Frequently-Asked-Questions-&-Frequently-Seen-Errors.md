@@ -2,9 +2,15 @@
 
 [MapleStory2-XML repository](https://github.com/Zintixx/MapleStory2-XML) in the [releases](https://github.com/Zintixx/MapleStory2-XML/releases) tab.
 
-## Where are the pre-generated Navmeshes?
+## Error while processing `server-table` on Maple2.File.Ingest "Sequence contains no matching element"
 
-Join the [community discord](https://discord.gg/MpWpH65ayZ) and go to [resources](https://discord.com/channels/1233581457470128209/1233585307870560337)
+Download a more recent version of `Server.m2d` from [MapleStory2-XML repository](https://github.com/Zintixx/MapleStory2-XML) in the [releases](https://github.com/Zintixx/MapleStory2-XML/releases) tab.
+
+## "Could not find file 'navmesh'" when joining the game
+
+You are probably missing the folder **Maple2.Server.Game/Navmeshes**, here's how you can fix it:
+
+- Inside the Maple2 folder, run the following command `git submodule update --init --recursive`
 
 ## Code 10061 when trying to log-in
 
