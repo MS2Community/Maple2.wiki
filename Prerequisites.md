@@ -33,7 +33,7 @@ If you know what you are doing, we also have instructions how to setup the serve
 
 6. MapleStory2 client
 
-    - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases/tag/v1.0.2) - This downloads directly from Steam
+    - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
 
 1. Customized Server.m2d & Xml.m2d
     1. Download our custom `Server.m2d`, `Server.m2h`, `Xml.m2d`, & `Xml.m2h` XML files from [MapleStory2-XML releases](https://github.com/Zintixx/MapleStory2-XML/releases) repository.
