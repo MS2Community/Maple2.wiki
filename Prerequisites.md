@@ -8,10 +8,7 @@ If you know what you are doing, we also have instructions how to setup the serve
 
     - [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/) (RECOMMENDED)
     - [Visual Studio Code](https://code.visualstudio.com/?wt.mc_id=vscom_downloads)
-
-    In case you prefer a Visual Studio alternative, you can use Rider. **Rider is paid but free for students.** The largest difference between Rider and Visual Studio will be, perhaps, different namings for the menu options, but you should be able to follow along the Visual Studio Setup analogously.
-
-    - [Rider](https://www.jetbrains.com/rider/)
+    - [Rider](https://www.jetbrains.com/rider/) **Rider is free for non-commercial usage** The largest difference between Rider and Visual Studio will be, perhaps, different namings for the menu options, but you should be able to follow along the Setup analogously.
 
 2. .NET 8.0 SDK for your platform. If you are using Windows 64 bit, download Windows x64. **If using Visual Studio 2022, you can skip this.**
 
