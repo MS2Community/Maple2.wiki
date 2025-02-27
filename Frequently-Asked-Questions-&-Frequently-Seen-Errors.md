@@ -23,3 +23,10 @@ LoginSession [DBG] <14> Logging in with user: pass:
 ```
 
 If there is not activity and no errors, the connection to the game should use port 20001.
+
+## When using docker: exec /app/Maple2.File.Ingest/docker-entrypoint.sh: no such file or directory
+
+Make the script executable by running:
+`chmod +x Maple2.File.Ingest/docker-entrypoint.sh`
+or
+`dos2unix Maple2.File.Ingest/docker-entrypoint.sh`
