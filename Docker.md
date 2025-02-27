@@ -6,8 +6,9 @@ In the case of this emulator you won't need to install **MySQL** and **.NET** in
 
 # Setup
 
-1. Up-to-date Maple2 repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY**
-    - [Github Repository](https://github.com/AngeloTadeucci/Maple2)
+1. Up-to-date [Maple2](https://github.com/AngeloTadeucci/Maple2) repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY AS ZIP**
+    - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository
+    - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
 1. MapleStory2 client
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
 1. Server.m2d & Xml.m2d
