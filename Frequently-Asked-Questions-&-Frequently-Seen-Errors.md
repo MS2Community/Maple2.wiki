@@ -27,6 +27,9 @@ If there is not activity and no errors, the connection to the game should use po
 ## When using docker: exec /app/Maple2.File.Ingest/docker-entrypoint.sh: no such file or directory
 
 Make the script executable by running:
+
 `chmod +x Maple2.File.Ingest/docker-entrypoint.sh`
+
 or
+
 `dos2unix Maple2.File.Ingest/docker-entrypoint.sh`
