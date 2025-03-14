@@ -24,7 +24,7 @@ In the case of this emulator you won't need to install **MySQL** and **.NET** in
 Go to where you cloned or extracted the Maple2 project.
 
 1. Copy and Rename `.env.example` to `.env`.
-1. Open the .env file and leave it open for the following instructions.
+1. Open the .env file with a text editor or code editor and leave it open for the following instructions.
 1. Rename `MS2_DATA_FOLDER` to `MS2_DOCKER_DATA_FOLDER`
     1. Go to where MapleStory2 Client is installed, copy the path of the Data folder (Example: `D:\MapleStory2\MapleStory 2 Client\Data`).
     1. Set the value of `MS2_DOCKER_DATA_FOLDER` as the path you just copied. Like `MS2_DOCKER_DATA_FOLDER=D:\MapleStory2\MapleStory 2 Client\Data`
