@@ -82,4 +82,4 @@ docker compose up game-ch0 -d
 
 Check again if everything is fine and you should see "Channel 1 has become active"!
 
-Any issues go to the [community discord server](https://discord.gg/UzUyy4gUgh) for help or check the [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/FAQ)!
+Any issues go to the [community discord server](https://discord.gg/UzUyy4gUgh) for help or check the [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/Frequently-Asked-Questions-&-Frequently-Seen-Errors)!
