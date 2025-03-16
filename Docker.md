@@ -77,7 +77,7 @@ docker compose logs -f
 We run the **Game** server after since it requires the **World** server to be running. Doing it with a single command wont work.
 
 ```sh
-docker compose up game-main -d
+docker compose up game-ch0 -d
 ```
 
 Check again if everything is fine and you should see "Channel 1 has become active"!
