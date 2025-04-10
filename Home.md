@@ -1,7 +1,7 @@
 # Welcome to the Maple2 wiki!
 
-For development it's recommended you follow this guide:
-- [Setup guide](https://github.com/AngeloTadeucci/Maple2/wiki/Prerequisites).
-
-If you just want to run the emulator, you could consider using Docker
-- [Docker guide](https://github.com/AngeloTadeucci/Maple2/wiki/Docker).
+It's easy to get the emulator running. Simply follow the instructions:
+1. [Prerequisites](https://github.com/AngeloTadeucci/Maple2/wiki/Prerequisites)
+2. [Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL)
+3. [Setting up the server](https://github.com/AngeloTadeucci/Maple2/wiki/Setting-up-the-server)
+4. [Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)
