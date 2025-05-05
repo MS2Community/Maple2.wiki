@@ -39,7 +39,7 @@ If you know what you are doing, we also have instructions how to setup the serve
     - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 
 1. Windows Terminal
-    - Some of the scripts to run the emulator uses **[Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US)**. 
+    - Some of the scripts to run the emulator REQUIRES **[Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US)**. 
     - More details about them at **[Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)**
 ***
 
