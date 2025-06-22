@@ -3,7 +3,7 @@
     - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository
     - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
 
-2. Install .NET 8, if you are using Visual Studio 22, it'll install for you.
+2. Install .NET 8. If you already did this, go to next step :)
 
 3. Go to where **MapleStory2 Client** is installed, copy the path of the **Data** folder (Example: `D:\MapleStory2\Maplestory 2 Client\Data`). 
 
@@ -13,7 +13,7 @@
 
 5. Run the project **Maple2.File.Ingest**, you can follow either of the following steps:
     1. You can open the solution in VS22 and select `Maple2.File.Ingest` in the top bar and run it
-    2. Or you can go to the **Maple2.File.Ingest** folder and run `dotnet run`
+    2. Or you can go to the **Maple2.File.Ingest** folder and run `dotnet run` in a terminal
 
 6. Wait for **Maple2.File.Ingest** to finish, go to the next step
 
