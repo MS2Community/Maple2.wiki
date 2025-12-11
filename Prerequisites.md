@@ -39,7 +39,7 @@ If you are a beginner, you want to use **Visual Studio 2022** for the entirety o
     - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 
 1. Windows Terminal (Optional)
-    - Some of the scripts to run the emulator REQUIRES **[Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US)**. 
+    - Some of the scripts to run the emulator use **[Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US)**. 
     - More details about them at **[Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)**
 ***
 
