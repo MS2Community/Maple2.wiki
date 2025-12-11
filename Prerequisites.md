@@ -17,7 +17,7 @@ If you are a beginner, you want to use **Visual Studio 2022** for the entirety o
 3. EF Core CLI is used for setting up the database and creating migrations
 
     - [EF Core CLI](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
-    - Use this command in terminal to install dotnet-ef: `dotnet tool install --global dotnet-ef`
+    - Use this command in terminal to install dotnet-ef: `dotnet tool install --global dotnet-ef --version 9.*`
 
 4. MySQL. When installing MySQL you can leave all the settings as default, just choose a username/password and don't forget it.
 
