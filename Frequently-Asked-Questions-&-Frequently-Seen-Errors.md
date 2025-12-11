@@ -33,3 +33,10 @@ Make the script executable by running:
 or
 
 `dos2unix Maple2.File.Ingest/docker-entrypoint.sh`
+
+## Error when running Ingest project
+`Unhandled exception. System.IO.FileNotFoundException: Could not load file or assembly 'System.Runtime, Version=10.0.0.0, Culture=neutral`
+
+Looks like version 10 of `dotnet-ef` is bugged, for now use version 9
+1. Uninstall `dotnet-ef` using: `dotnet tool uninstall --global dotnet-ef`
+2. Install version 9 using: `dotnet tool install --global dotnet-ef --version 9.*`
