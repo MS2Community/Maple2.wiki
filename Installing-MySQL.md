@@ -7,7 +7,7 @@
 
 4. Keep clicking next and finish the setup.
 
-![Mysql_Instalation-a162db7072c7b98aaa948597d337dfd6](https://github.com/AngeloTadeucci/Maple2/assets/15664821/7f6076d5-b00f-46d7-bbe4-b54c83f6e79e)
+![Mysql_Instalation-a162db7072c7b98aaa948597d337dfd6](https://github.com/MS2Community/Maple2/assets/15664821/7f6076d5-b00f-46d7-bbe4-b54c83f6e79e)
 
 ## Database GUI
 
@@ -21,9 +21,9 @@ A tested and recommended tool is [DBeaver](https://dbeaver.io/download/).
 1. Select MySQL and click next.
 1. Add the database, username and password then click finish.
 
-![DBeaver_AddDB-e7345838eb516ee3d9dd0f86a8a59fbe](https://github.com/AngeloTadeucci/Maple2/assets/15664821/ece33865-34df-4fa4-896a-af24d6310681)
+![DBeaver_AddDB-e7345838eb516ee3d9dd0f86a8a59fbe](https://github.com/MS2Community/Maple2/assets/15664821/ece33865-34df-4fa4-896a-af24d6310681)
 
 ***
 
-# [Next step - Setting up the server](https://github.com/AngeloTadeucci/Maple2/wiki/Setting-up-the-server)
+# [Next step - Setting up the server](https://github.com/MS2Community/Maple2/wiki/Setting-up-the-server)
 
