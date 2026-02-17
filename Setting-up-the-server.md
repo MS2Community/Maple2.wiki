@@ -1,7 +1,7 @@
-1. Clone [Maple2](https://github.com/AngeloTadeucci/Maple2). If you already did this, go to next step :)
+1. Clone [Maple2](https://github.com/MS2Community/Maple2). If you already did this, go to next step :)
 
     - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository
-    - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
+    - Or you can use this command `git clone --recurse-submodules https://github.com/MS2Community/Maple2`
 
 2. Install .NET 8. If you already did this, go to next step :)
 
@@ -9,7 +9,7 @@
 
 4. Go into your **Maple2** server folder, make copy of the file `.env.example` and rename it to `.env` and open it with a text editor or code editor.
     1. Update **MS2_DATA_FOLDER** to the path you copied in the last step
-    2. Update **DB_PASSWORD** with the password you used on the third step of [Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Setup#installing-mysql)
+    2. Update **DB_PASSWORD** with the password you used on the third step of [Installing MySQL](https://github.com/MS2Community/Maple2/wiki/Setup#installing-mysql)
 
 5. Run the project **Maple2.File.Ingest**, you can follow either of the following steps:
     1. You can open the solution in VS22 and select `Maple2.File.Ingest` in the top bar and run it
@@ -19,4 +19,4 @@
 
 ***
 
-# [Next step - Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)
+# [Next step - Running the server](https://github.com/MS2Community/Maple2/wiki/Running-the-server)
