@@ -23,10 +23,10 @@ If you are a beginner, you want to use **Visual Studio 2022** for the entirety o
 
     - [MySQL](https://dev.mysql.com/downloads/windows/installer/8.0.html)
 
-5. Up-to-date [Maple2](https://github.com/AngeloTadeucci/Maple2) repository. **DOWNLOADING THE REPOSITORY AS ZIP WILL NOT WORK**
+5. Up-to-date [Maple2](https://github.com/MS2Community/Maple2) repository. **DOWNLOADING THE REPOSITORY AS ZIP WILL NOT WORK**
 
     - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository 
-    - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
+    - Or you can use this command `git clone --recurse-submodules https://github.com/MS2Community/Maple2`
     - If you downloaded as zip, you need to run this command on the `Maple2` folder: `git submodule update --init --recursive`
 
 6. MapleStory2 client
@@ -40,8 +40,8 @@ If you are a beginner, you want to use **Visual Studio 2022** for the entirety o
 
 1. Windows Terminal (Optional)
     - Some of the scripts to run the emulator use **[Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US)**. 
-    - More details about them at **[Running the server](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)**
+    - More details about them at **[Running the server](https://github.com/MS2Community/Maple2/wiki/Running-the-server)**
 ***
 
 
-# [Next step - Installing MySQL](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL)
+# [Next step - Installing MySQL](https://github.com/MS2Community/Maple2/wiki/Installing-MySQL)
