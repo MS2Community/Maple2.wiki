@@ -15,7 +15,7 @@ For development you can use the file `dev.bat` located at the root of the projec
 
 Example:
 
-![image](https://github.com/AngeloTadeucci/Maple2/assets/15664821/35b47ef5-537c-4b83-9da7-406e5a6676c1)
+![image](https://github.com/MS2Community/Maple2/assets/15664821/35b47ef5-537c-4b83-9da7-406e5a6676c1)
 
 ## Quick startup of servers for general use
 
