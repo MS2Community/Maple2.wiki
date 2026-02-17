@@ -14,7 +14,7 @@ You are probably missing the folder **Maple2.Server.Game/Navmeshes**, here's how
 
 ## Code 10061 when trying to log-in
 
-Make sure all servers are running [instructions here](https://github.com/AngeloTadeucci/Maple2/wiki/Running-the-server)
+Make sure all servers are running [instructions here](https://github.com/MS2Community/Maple2/wiki/Running-the-server)
 
 If they all are running you should see activity in the `Maple2.Server.Login` console prompt like:
 ```txt
