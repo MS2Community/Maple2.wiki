@@ -6,9 +6,9 @@ In the case of this emulator you won't need to install **MySQL** and **.NET** in
 
 # Setup
 
-1. Up-to-date [Maple2](https://github.com/AngeloTadeucci/Maple2) repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY AS ZIP**
+1. Up-to-date [Maple2](https://github.com/MS2Community/Maple2) repository. **ITS NOT RECOMMENDED TO DOWNLOAD THE REPOSITORY AS ZIP**
     - You can use [Github Desktop](https://github.com/apps/desktop) to clone the repository
-    - Or you can use this command `git clone --recurse-submodules https://github.com/AngeloTadeucci/Maple2`
+    - Or you can use this command `git clone --recurse-submodules https://github.com/MS2Community/Maple2`
 1. MapleStory2 client
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
 1. Server.m2d & Xml.m2d
@@ -37,7 +37,7 @@ Go to where you cloned or extracted the Maple2 project.
 
 When starting the database container you might get an error like `Error response from daemon: Ports are not available`. 
 
-To fix this go to the `compose.yml` file in the root of the `Maple2` folder, look for the `mysql` service and in the `ports` section use a new available port like `- 3307:3306`. This new port is only used for outside connection of docker, for example [DBeaver](https://github.com/AngeloTadeucci/Maple2/wiki/Installing-MySQL#database-gui).
+To fix this go to the `compose.yml` file in the root of the `Maple2` folder, look for the `mysql` service and in the `ports` section use a new available port like `- 3307:3306`. This new port is only used for outside connection of docker, for example [DBeaver](https://github.com/MS2Community/Maple2/wiki/Installing-MySQL#database-gui).
 
 ## Setup Database and ingest Metadata
 
@@ -84,4 +84,4 @@ docker compose up game-ch0 -d
 
 Check again if everything is fine and you should see "Channel 1 has become active"!
 
-Any issues go to the [community discord server](https://discord.gg/UzUyy4gUgh) for help or check the [FAQ](https://github.com/AngeloTadeucci/Maple2/wiki/Frequently-Asked-Questions-&-Frequently-Seen-Errors)!
+Any issues go to the [community discord server](https://discord.gg/UzUyy4gUgh) for help or check the [FAQ](https://github.com/MS2Community/Maple2/wiki/Frequently-Asked-Questions-&-Frequently-Seen-Errors)!
