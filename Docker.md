@@ -12,7 +12,7 @@ In the case of this emulator you won't need to install **MySQL** and **.NET** in
 1. MapleStory2 client
     - [Mushroom Launcher/Downloader](https://github.com/shuabritze/mushroom-launcher/releases) - This downloads directly from Steam
 1. Server.m2d & Xml.m2d
-    1. Download our custom `Server.m2d`, `Server.m2h`, `Xml.m2d`, & `Xml.m2h` XML files from [MapleStory2-XML releases](https://github.com/Zintixx/MapleStory2-XML/releases) repository.
+    1. Download our custom `Server.m2d`, `Server.m2h`, `Xml.m2d`, & `Xml.m2h` XML files from [MapleStory2-XML releases](https://github.com/MS2Community/MapleStory2-XML/releases) repository.
     1. Place the four files inside the MapleStory 2 client folder within the Data folder. The Data folder is where you will see an existing `Xml.m2d` and `Xml.m2h`. Place all of them in this Data folder, replacing the existing `Xml.m2d` and `Xml.m2h` files.
     - _The `Xml.m2d` is optional but you will get some fixes and translated strings._
 1. Install `Docker Desktop` on Windows or `Docker Engine` on Linux
