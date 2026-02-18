@@ -1,10 +1,10 @@
 ## Where is the file `Server.m2d`? 
 
-[MapleStory2-XML repository](https://github.com/Zintixx/MapleStory2-XML) in the [releases](https://github.com/Zintixx/MapleStory2-XML/releases) tab.
+[MapleStory2-XML repository](https://github.com/MS2Community/MapleStory2-XML) in the [releases](https://github.com/MS2Community/MapleStory2-XML/releases) tab.
 
 ## Error while processing `server-table` on Maple2.File.Ingest "Sequence contains no matching element"
 
-Download a more recent version of `Server.m2d` from [MapleStory2-XML repository](https://github.com/Zintixx/MapleStory2-XML) in the [releases](https://github.com/Zintixx/MapleStory2-XML/releases) tab.
+Download a more recent version of `Server.m2d` from [MapleStory2-XML repository](https://github.com/MS2Community/MapleStory2-XML) in the [releases](https://github.com/MS2Community/MapleStory2-XML/releases) tab.
 
 ## "Could not find file 'navmesh'" when joining the game
 
